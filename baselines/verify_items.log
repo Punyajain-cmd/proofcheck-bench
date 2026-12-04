@@ -1,0 +1,16 @@
+schema: 42
+label/step consistency: 42
+step in range: 22
+proof_text matches steps: 42
+not in MATH-500 holdout: 42
+licence recorded: 42
+licence whitelisted (no CC BY-SA): 42
+no ProcessBench / StackExchange rows: 42
+item_sha256 recomputes: 42
+upstream sha recorded: 42
+V0 item identical to v0 file: 20
+PRM steps identical: 20
+PRM correct: no -1: 10
+PRM earliest -1 = last labelled step: 10
+all PRM items located upstream: 1
+FAILURES: none

@@ -1,0 +1,45 @@
+starting with MemAvailable=10306MB at Fri Dec  4 18:55:58 UTC 2026
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 13769.71it/s]
+pcb1_001 flawed 3 2.2s
+pcb1_002 flawed 3 2.6s
+pcb1_003 flawed 2 1.9s
+pcb1_004 flawed 7 2.7s
+pcb1_005 flawed 5 2.4s
+pcb1_006 flawed 5 2.5s
+pcb1_007 correct None 1.8s
+pcb1_008 flawed 2 2.1s
+pcb1_009 flawed 3 2.2s
+pcb1_010 correct None 1.8s
+pcb1_011 flawed 3 2.1s
+pcb1_012 flawed 3 2.2s
+pcb1_013 flawed 6 2.4s
+pcb1_014 flawed 5 2.3s
+pcb1_015 flawed 8 1.7s
+pcb1_016 correct None 1.9s
+pcb1_017 flawed 3 2.0s
+pcb1_018 flawed 3 1.9s
+pcb1_019 correct None 1.7s
+pcb1_020 flawed 2 1.8s
+pcb1_021 correct None 1.7s
+pcb1_022 flawed 7 2.2s
+pcb1_023 flawed 2 1.9s
+pcb1_024 flawed 4 2.0s
+pcb1_025 flawed 3 2.1s
+pcb1_026 flawed 3 2.0s
+pcb1_027 flawed 3 2.0s
+pcb1_028 correct None 1.8s
+pcb1_029 flawed 3 2.1s
+pcb1_030 correct None 1.6s
+pcb1_031 flawed 3 1.9s
+pcb1_032 correct None 1.5s
+pcb1_033 flawed 2 2.5s
+pcb1_034 flawed 3 1.8s
+pcb1_035 flawed 3 2.0s
+pcb1_036 flawed 5 2.4s
+pcb1_037 flawed 3 1.9s
+pcb1_038 correct None 1.6s
+pcb1_039 flawed 3 2.0s
+pcb1_040 flawed 5 2.1s
+pcb1_041 flawed 7 2.3s
+pcb1_042 flawed 3 2.0s
